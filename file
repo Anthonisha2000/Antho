@@ -10,4 +10,14 @@ Hi
 <a href="https://www.example.com">This is a link</a>
 <img src="example.jpg" alt="Example Image" width="200" height="100">
 </body>
-</html------>
+</html--<html>
+<head>
+<title>My second HTML Page</title>
+</head>
+<body>
+<h1>My second  Heading</h1>
+<p>My second  paragraph.</p>
+<a href="https://www.example.com">This is a link</a>
+<img src="example.jpg" alt="Example Image" width="200" height="100">
+</body>
+</html------>---->
